@@ -1,5 +1,6 @@
 import {
   PLUFY_APP_STORE_BASE_URL,
+  PLUFY_DEFAULT_APPLE_PT,
   buildPlufyAppStoreUrl,
   buildPlufySmartAppBannerContent,
   classifyPlufySource,
@@ -66,16 +67,23 @@ describe('plufyLinks', () => {
     })
   })
 
-  it('falls back to base App Store URL when provider token is absent and builds campaign URL when present', () => {
+  it('builds campaign URL using default Apple provider token, supports env override, and falls back when empty', () => {
+    expect(buildPlufyAppStoreUrl('yt-bio')).toBe(
+      `https://apps.apple.com/app/apple-store/id6831783212?pt=${PLUFY_DEFAULT_APPLE_PT}&ct=yt_bio&mt=8`,
+    )
+    expect(buildPlufySmartAppBannerContent()).toBe(
+      `app-id=6831783212, affiliate-data=pt=${PLUFY_DEFAULT_APPLE_PT}&ct=web_banner`,
+    )
+
     expect(buildPlufyAppStoreUrl('yt-bio', '')).toBe(PLUFY_APP_STORE_BASE_URL)
     expect(buildPlufySmartAppBannerContent('')).toBe('app-id=6831783212')
 
-    vi.stubEnv('NEXT_PUBLIC_PLUFY_APPLE_PT', '12345678')
-    expect(buildPlufyAppStoreUrl('yt-bio')).toBe(
-      'https://apps.apple.com/app/apple-store/id6831783212?pt=12345678&ct=yt_bio&mt=8',
+    vi.stubEnv('NEXT_PUBLIC_PLUFY_APPLE_PT', '99999999')
+    expect(buildPlufyAppStoreUrl('ig-bio')).toBe(
+      'https://apps.apple.com/app/apple-store/id6831783212?pt=99999999&ct=ig_bio&mt=8',
     )
     expect(buildPlufySmartAppBannerContent()).toBe(
-      'app-id=6831783212, affiliate-data=pt=12345678&ct=web_banner',
+      'app-id=6831783212, affiliate-data=pt=99999999&ct=web_banner',
     )
   })
 })

@@ -2,6 +2,7 @@ import { track } from '@vercel/analytics'
 
 export const PLUFY_APP_STORE_ID = '6831783212'
 export const PLUFY_APP_STORE_BASE_URL = `https://apps.apple.com/app/id${PLUFY_APP_STORE_ID}`
+export const PLUFY_DEFAULT_APPLE_PT = '129555910'
 
 export type PlufyChannel = 'instagram' | 'youtube' | 'web' | 'direct'
 
@@ -23,7 +24,9 @@ interface WindowWithAnalytics extends Window {
 }
 
 export function getAppleProviderToken(): string {
-  return (process.env.NEXT_PUBLIC_PLUFY_APPLE_PT ?? '').trim()
+  return (
+    process.env.NEXT_PUBLIC_PLUFY_APPLE_PT ?? PLUFY_DEFAULT_APPLE_PT
+  ).trim()
 }
 
 export function normalizePlufySource(raw?: string | null): string {
