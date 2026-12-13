@@ -1,4 +1,11 @@
 import { PlufyGameFrame } from '@/components/games/plufy/PlufyGameFrame'
+import {
+  PLUFY_APP_STORE_BASE_URL,
+  buildPlufyAppStoreUrl,
+  buildPlufySmartAppBannerContent,
+  resolvePlufyWebLandingSource,
+  trackPlufyAppStoreClick,
+} from '@/lib/plufyLinks'
 import { Seo } from '@/lib/seo'
 import {
   ArrowLeftIcon,
@@ -11,9 +18,8 @@ import {
 } from 'lucide-react'
 import Head from 'next/head'
 import Link from 'next/link'
+import { useRouter } from 'next/router'
 import { FaApple as Apple } from 'react-icons/fa'
-
-const APP_STORE_URL = 'https://apps.apple.com/app/id6831783212'
 
 const STORYBOOKS = [
   {
@@ -55,6 +61,17 @@ const TRUST_POINTS = [
 ] as const
 
 export default function PlufyGamePage() {
+  const router = useRouter()
+  const search = router.asPath.includes('?')
+    ? router.asPath.slice(router.asPath.indexOf('?'))
+    : ''
+  const landingSource = router.isReady
+    ? resolvePlufyWebLandingSource(search)
+    : 'web_demo'
+
+  const appStoreUrl = buildPlufyAppStoreUrl(landingSource)
+  const smartAppBanner = buildPlufySmartAppBannerContent()
+
   return (
     <>
       <Seo
@@ -65,7 +82,7 @@ export default function PlufyGamePage() {
       <Head>
         <meta
           name="apple-itunes-app"
-          content="app-id=6831783212"
+          content={smartAppBanner}
           key="apple-itunes-app"
         />
       </Head>
@@ -91,15 +108,18 @@ export default function PlufyGamePage() {
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-4 sm:ml-auto">
-              <Link
-                href={APP_STORE_URL}
+              <a
+                href={appStoreUrl || PLUFY_APP_STORE_BASE_URL}
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={() =>
+                  trackPlufyAppStoreClick(landingSource, 'landing_top')
+                }
                 className="inline-flex items-center gap-2 rounded-full bg-zinc-900 px-4 py-2 text-xs font-bold text-white shadow-sm transition-all hover:scale-105 hover:bg-zinc-800 dark:bg-white dark:text-zinc-950 dark:hover:bg-zinc-200"
               >
                 <Apple className="h-4 w-4" />
                 <span>App Store’da İndir</span>
-              </Link>
+              </a>
               <Link
                 href="/games/plufy/gizlilik-politikasi"
                 className="text-sm font-medium text-muted-foreground underline underline-offset-4 hover:text-foreground"
@@ -166,15 +186,18 @@ export default function PlufyGamePage() {
                 ücretsiz.
               </p>
             </div>
-            <Link
-              href={APP_STORE_URL}
+            <a
+              href={appStoreUrl || PLUFY_APP_STORE_BASE_URL}
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() =>
+                trackPlufyAppStoreClick(landingSource, 'landing_bottom')
+              }
               className="inline-flex shrink-0 items-center gap-2 rounded-full bg-zinc-900 px-5 py-2.5 text-xs font-bold text-white shadow-sm transition-all hover:scale-105 hover:bg-zinc-800 dark:bg-white dark:text-zinc-950 dark:hover:bg-zinc-200"
             >
               <Apple className="h-4 w-4" />
               <span>App Store’da Ücretsiz İndir</span>
-            </Link>
+            </a>
           </div>
         </div>
       </div>
