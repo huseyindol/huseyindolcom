@@ -147,6 +147,14 @@
     "@humanfs/node": "^0.17.0",
     "baseline-browser-mapping": "^2.11.25",
     "fflate": "^0.8.3",
-    "browserslist": "^4.29.0"
+    "browserslist": "^4.29.0",
+    "cross-spawn": "^7.1.1",
+    "css-what": "^8.1.0",
+    "glob": "^14.0.6",
+    "postcss-selector-parser": "^6.1.5",
+    "seroval": "^1.6.10",
+    "vite": "^8.3.3",
+    "minimatch": "^11.0.8",
+    "zod": "^4.6.7"
   }
 }
