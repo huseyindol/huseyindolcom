@@ -1,6 +1,6 @@
 # Plufy's World — Privacy Policy
 
-_Effective date: November 9, 2026_
+_Effective date: December 29, 2026_
 
 ## In short
 
@@ -8,7 +8,7 @@ _Effective date: November 9, 2026_
 - Game progress is stored **only on your device**; it is never sent to us or anyone else.
 - The game shows ads through **Google AdMob**. Every ad request is made for non-personalized ads, with Google's child-directed treatment tag and the strictest content rating (G). The app does not request the advertising identifier (IDFA) and never asks for tracking permission.
 - There are no in-app purchases in the app.
-- To improve the game, anonymous usage statistics (which screens are opened, which book page is finished or left unfinished and how long it took) are collected with **Google Analytics for Firebase**. They are not linked to your identity, are not used for advertising or tracking, and are deleted after 2 months (see section 6).
+- To improve the game, anonymous usage statistics (which screens are opened, which book page or game round is finished or left unfinished and how long it took) are collected with **Google Analytics for Firebase**. They are not linked to your identity, are not used for advertising or tracking, and are deleted after 2 months (see section 6).
 - **Web demo (huseyindol.com/games/plufy):** no ads, no purchases and no analytics tools. Progress is kept only in your browser's local storage (localStorage). Read-aloud (if available on the web) uses the browser's own speech engine. The site hosting the page keeps its own server logs under its own policy.
 
 ## 1. Who we are
@@ -19,7 +19,7 @@ Plufy's World (Turkish name: Plufy'nin Dünyası) is a storybook game for famili
 
 To work, the game stores only the following information **locally on your device**. It never leaves the device, is not sent to us and is not shared with anyone:
 
-- Progress: finished pages, stars and the colors made in the colors book
+- Progress: finished pages and game rounds, stars and the colors made in the colors book
 - Settings: sound effects, music, vibration, read-aloud and language preference
 - Whether the tutorial has been shown, and the number of finished games (for ad frequency)
 
@@ -48,7 +48,7 @@ How Google uses this information is governed by its own policies: [Google Privac
 
 **When ads appear.**
 
-- Ads never appear during play; they are shown only after a book page is finished, on the way back to the book.
+- Ads never appear during play; they are shown only after a book page or game round (Jigsaw, Memory) is finished.
 - The first 3 games are ad-free; after that one ad every 3 finished games (the first ad appears at the 6th finished game) and no more than 6 per session. There are no ads in the tutorial, at launch, on the meadow, on the picnic screen or in Settings.
 - Tapping an ad may take you outside the app (to the App Store or a website).
 - Without an internet connection no ads are shown and the game simply continues.
@@ -59,7 +59,7 @@ There are no in-app purchases in the app; neither the game screens nor Settings 
 
 ## 5. Read-aloud
 
-In the colors book, the color and object name on a finished page are read aloud using the iPhone's built-in speech voice. This happens entirely on the device and works offline; nothing is recorded and no data is sent. Read-aloud can be turned off in Settings.
+Names in the books and games (colors, letters, fruits, pictures and cards) are read aloud with the iPhone's built-in speech voice, in the language the game is set to. This happens entirely on the device and works offline; nothing is recorded and no data is sent. Read-aloud can be turned off in Settings.
 
 ## 6. Analytics (Google Analytics for Firebase) and crash reports
 
@@ -67,8 +67,8 @@ To understand which parts of the game are enjoyed and which pages are hard, and 
 
 **What is collected.** Only the following in-game events are sent, using fixed names and numbers:
 
-- The screen that is opened (meadow, picnic, books, play, Settings)
-- The book that is opened; the number of the page that is started, finished or left unfinished, the play time (in seconds), whether the page had been finished before, and the stars earned in the colors book
+- The screen that is opened (meadow, picnic, books, games, Settings)
+- The book or game that is opened; the number of the page or round that is started, finished or left unfinished, the play time (in seconds), whether it had been finished before, and the stars earned in the books and games that award them (Colors, Fruits, Jigsaw, Memory)
 - A book being completed and an interstitial ad being shown
 - App usage measured automatically by Google: first open, number and length of sessions, app version, device model and operating system version
 - A random **app instance ID** specific to this installation of the app (not the advertising identifier; it is reset when the app is deleted) and an **approximate location** at country/city level derived from the masked IP address (the IP address is not stored)
@@ -91,7 +91,7 @@ Because children in the family may also play Plufy's World, we designed the game
 
 - Every ad request is made non-personalized and with Google's child-directed treatment tag for COPPA (see section 3).
 - Analytics collects only anonymous gameplay statistics; no advertising identifier, user ID or free text is sent, and it is not used for advertising (see section 6).
-- Settings and external links such as this privacy policy are behind a parental gate: on the picnic screen where the three books are, press and hold the gear icon in the top-right corner for 1.5 seconds.
+- Settings and external links such as this privacy policy are behind a parental gate: on the picnic screen with the books or the screen with the games, press and hold the gear icon in the top-right corner for 1.5 seconds.
 - There are no accounts, chat, user-generated content or social media in the game.
 
 ## 8. Data retention and deletion

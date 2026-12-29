@@ -1,6 +1,6 @@
 # Plufy'nin Dünyası — Gizlilik Politikası
 
-_Yürürlük tarihi: 9 Kasım 2026_
+_Yürürlük tarihi: 29 Aralık 2026_
 
 ## Kısaca
 
@@ -8,7 +8,7 @@ _Yürürlük tarihi: 9 Kasım 2026_
 - Oyundaki ilerleme yalnızca **cihazınızda** saklanır; bize ya da başka birine gönderilmez.
 - Oyun, **Google AdMob** üzerinden reklam gösterir. Her reklam isteği kişiselleştirilmemiş reklam, Google'ın çocuklara yönelik işlem etiketi ve en kısıtlı içerik sınırı (G) ile yapılır. Uygulama reklam kimliği (IDFA) istemez ve izleme izni sormaz.
 - Uygulamada uygulama içi satın alma yoktur.
-- Oyunu iyileştirmek için **Google Analytics for Firebase** ile anonim kullanım istatistikleri (hangi ekranların açıldığı, hangi kitap sayfasının ne kadar sürede bitirildiği ya da yarıda bırakıldığı) toplanır. Bu bilgiler kimliğinize bağlanmaz, reklam ya da izleme için kullanılmaz ve 2 ay sonra silinir (bkz. 6. bölüm).
+- Oyunu iyileştirmek için **Google Analytics for Firebase** ile anonim kullanım istatistikleri (hangi ekranların açıldığı, hangi kitap sayfasının ya da oyun turunun ne kadar sürede bitirildiği ya da yarıda bırakıldığı) toplanır. Bu bilgiler kimliğinize bağlanmaz, reklam ya da izleme için kullanılmaz ve 2 ay sonra silinir (bkz. 6. bölüm).
 - **Web demosu (huseyindol.com/games/plufy):** reklam, satın alma ve analiz aracı yoktur. İlerleme yalnızca tarayıcınızın yerel depolamasında (localStorage) tutulur. Sesli okuma (web'de açıksa) tarayıcının kendi konuşma motorunu kullanır. Sayfayı barındıran site, kendi sunucu kayıtlarını kendi politikasına göre tutar.
 
 ## 1. Biz kimiz
@@ -19,7 +19,7 @@ Plufy'nin Dünyası (İngilizce adı: Plufy's World), bağımsız geliştirici *
 
 Oyun, oynanabilmesi için yalnızca aşağıdaki bilgileri **cihazınızda yerel olarak** saklar. Bu bilgiler cihazdan çıkmaz, bize iletilmez ve kimseyle paylaşılmaz:
 
-- İlerleme: tamamlanan sayfalar, yıldızlar ve Renkler kitabında yapılan renkler
+- İlerleme: tamamlanan sayfalar ve oyun turları, yıldızlar ve Renkler kitabında yapılan renkler
 - Ayarlar: ses efektleri, müzik, titreşim, sesli okuma ve dil tercihi
 - Öğreticinin görülüp görülmediği ve reklam sıklığı için bitirilen oyun sayısı
 
@@ -48,7 +48,7 @@ Google'ın bu bilgileri nasıl kullandığı kendi politikalarına tabidir: [Goo
 
 **Reklamların zamanlaması.**
 
-- Reklamlar oyun ortasında asla gösterilmez; yalnızca bir kitap sayfası bittikten sonra, kitaba dönerken gösterilir.
+- Reklamlar oyun ortasında asla gösterilmez; yalnızca bir kitap sayfası ya da oyun turu (Yapboz, Hafıza) bittikten sonra gösterilir.
 - İlk 3 oyun reklamsızdır; ardından her 3 biten oyunda bir (ilk reklam 6. biten oyundadır) ve bir oturumda en fazla 6 reklam gösterilir. Öğretici bölümünde, açılışta, çayırda, piknik ekranında ve Ayarlar'da reklam yoktur.
 - Reklama dokunmak sizi uygulamanın dışına (App Store ya da bir web sitesi) götürebilir.
 - İnternet bağlantısı yoksa reklam gösterilmez; oyun beklemeden devam eder.
@@ -59,7 +59,7 @@ Uygulamada uygulama içi satın alma yoktur; oyun ekranlarında ve Ayarlar'da sa
 
 ## 5. Sesli okuma
 
-Renkler kitabında bitirilen sayfadaki renk ve nesne adı, iPhone'un yerleşik konuşma sesiyle okunur. Bu işlem tamamen cihazda yapılır, internet gerektirmez; ses kaydı yapılmaz ve hiçbir veri gönderilmez. Sesli okuma Ayarlar'dan kapatılabilir.
+Kitaplardaki ve oyunlardaki adlar (renkler, harfler, meyveler, resimler ve kartlar) iPhone'un yerleşik konuşma sesiyle, oyunun açık olduğu dilde okunur. Bu işlem tamamen cihazda yapılır, internet gerektirmez; ses kaydı yapılmaz ve hiçbir veri gönderilmez. Sesli okuma Ayarlar'dan kapatılabilir.
 
 ## 6. Analiz (Google Analytics for Firebase) ve çökme raporları
 
@@ -67,8 +67,8 @@ Oyunun hangi bölümlerinin sevildiğini ve hangi sayfalarda zorlanıldığını
 
 **Toplanan bilgiler.** Yalnızca şu oyun içi olaylar, sabit adlar ve sayılarla gönderilir:
 
-- Açılan ekran (çayır, piknik, kitaplar, oyun, Ayarlar)
-- Açılan kitap; başlatılan, bitirilen ya da yarıda bırakılan sayfanın numarası, oynama süresi (saniye), sayfanın daha önce bitirilip bitirilmediği ve Renkler kitabında kazanılan yıldız sayısı
+- Açılan ekran (çayır, piknik, kitaplar, oyunlar, Ayarlar)
+- Açılan kitap ya da oyun; başlatılan, bitirilen ya da yarıda bırakılan sayfanın ya da turun numarası, oynama süresi (saniye), daha önce bitirilip bitirilmediği ve yıldız verilen kitap ve oyunlarda (Renkler, Meyveler, Yapboz, Hafıza) kazanılan yıldız sayısı
 - Kitabın tamamlanması ve bir geçiş reklamının gösterildiği
 - Google'ın otomatik olarak ölçtüğü uygulama kullanımı: ilk açılış, oturum sayısı ve süresi, uygulama sürümü, cihaz modeli ve işletim sistemi sürümü
 - Uygulamanın bu kurulumuna özgü rastgele bir **uygulama örneği kimliği** (reklam kimliği değildir; uygulama silinince sıfırlanır) ve maskelenmiş IP adresinden türetilen ülke/şehir düzeyinde **yaklaşık konum** (IP adresi saklanmaz)
@@ -91,7 +91,7 @@ Plufy'nin Dünyası'nı ailedeki çocuklar da oynayabildiği için oyunu, kimli�
 
 - Her reklam isteği, Google'ın COPPA kapsamındaki çocuklara yönelik işlem etiketiyle ve kişiselleştirilmemiş olarak yapılır (bkz. 3. bölüm).
 - Analitik yalnızca anonim oyun istatistiği toplar; reklam kimliği, kullanıcı kimliği ya da serbest metin gönderilmez ve reklam için kullanılmaz (bkz. 6. bölüm).
-- Ayarlar ve bu gizlilik politikası gibi dış bağlantılar ebeveyn kapısının arkasındadır: üç kitabın durduğu piknik ekranında sağ üstteki dişli simgesine 1,5 saniye basılı tutulur.
+- Ayarlar ve bu gizlilik politikası gibi dış bağlantılar ebeveyn kapısının arkasındadır: kitapların durduğu piknik ekranında ya da oyunların durduğu ekranda sağ üstteki dişli simgesine 1,5 saniye basılı tutulur.
 - Oyunda hesap, sohbet, kullanıcı içeriği ya da sosyal medya yoktur.
 
 ## 8. Veri saklama ve silme
